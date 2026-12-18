@@ -1,0 +1,32 @@
+{
+ "labels": [
+  "Neqativ",
+  "Neytral",
+  "Pozitiv"
+ ],
+ "models": [
+  {
+   "name": "tfidf",
+   "type": "sklearn_tfidf",
+   "path": "tfidf_lr.joblib",
+   "weight": 0.05
+  },
+  {
+   "name": "svm",
+   "type": "sklearn_tfidf",
+   "path": "svm.joblib",
+   "weight": 0.95
+  }
+ ],
+ "multipliers": [
+  1.05,
+  1.0,
+  1.1
+ ],
+ "selected_by": {
+  "metric": "novel macro F1 (val titles with max sim < 0.6)",
+  "novel_f1": 0.7034,
+  "old_f1": 0.8719,
+  "command": "python 03_blend.py tfidf svm"
+ }
+}

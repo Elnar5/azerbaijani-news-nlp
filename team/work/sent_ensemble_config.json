@@ -1,0 +1,42 @@
+{
+  "track": "sentiment",
+  "classes": [
+    "Neqativ",
+    "Neytral",
+    "Pozitiv"
+  ],
+  "total_params": 867252819,
+  "nested_macro_f1": 0.843009,
+  "models": [
+    {
+      "name": "jhu-clsp/mmBERT-base (soup 5-fold)",
+      "subdir": "sent_mmbert_kd5",
+      "weight": 0.230229,
+      "mu": -1.06663798,
+      "sd": 2.07990354,
+      "params": 306944259
+    },
+    {
+      "name": "xlm-roberta-large (soup 5-fold)",
+      "subdir": "sent_xlmrl_kd5",
+      "weight": 0.629046,
+      "mu": -0.23997227,
+      "sd": 2.18937962,
+      "params": 559896579
+    },
+    {
+      "name": "TF-IDF + LinearSVC C=3",
+      "subdir": "svm",
+      "weight": 0.140725,
+      "mu": -0.51536427,
+      "sd": 1.20243911,
+      "params": 411981
+    }
+  ],
+  "bias": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "threshold": 0.5
+}

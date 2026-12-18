@@ -1,0 +1,49 @@
+{
+ "labels": [
+  "Neqativ",
+  "Neytral",
+  "Pozitiv"
+ ],
+ "blend": "prob",
+ "test_files": {
+  "tfidf": "test_tfidf.csv",
+  "svm": "test_svm.csv",
+  "xlmrl": "test_xlmrl_full.csv"
+ },
+ "models": [
+  {
+   "name": "tfidf",
+   "type": "sklearn_tfidf",
+   "path": "tfidf_lr.joblib",
+   "weight": 0.1,
+   "temperature": 1.0
+  },
+  {
+   "name": "svm",
+   "type": "sklearn_tfidf",
+   "path": "svm.joblib",
+   "weight": 0.2,
+   "temperature": 1.0
+  },
+  {
+   "name": "xlmrl",
+   "type": "transformer",
+   "path": "xlmrl_full",
+   "max_len": 64,
+   "batch_size": 64,
+   "weight": 0.7,
+   "temperature": 2.5148
+  }
+ ],
+ "multipliers": [
+  1.05,
+  1.0,
+  0.8
+ ],
+ "selected_by": {
+  "metric": "novel macro F1 (val titles with max sim < 0.6)",
+  "novel_f1": 0.7746,
+  "old_f1": 0.8902,
+  "command": "python 03_blend.py tfidf svm xlmrl --calibrate"
+ }
+}

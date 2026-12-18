@@ -1,0 +1,42 @@
+{
+  "track": "sentiment",
+  "classes": [
+    "Neqativ",
+    "Neytral",
+    "Pozitiv"
+  ],
+  "total_params": 867252819,
+  "nested_macro_f1": 0.850988,
+  "models": [
+    {
+      "name": "sent_mmbert_kd5 [jhu-clsp/mmBERT-base]",
+      "subdir": "sent_mmbert_kd5",
+      "weight": 0.057061,
+      "mu": -1.06663798,
+      "sd": 2.07990354,
+      "params": 306944259
+    },
+    {
+      "name": "xlmrl_para [xlm-roberta-large]",
+      "subdir": "xlmrl_para",
+      "weight": 0.729462,
+      "mu": -0.17945171,
+      "sd": 2.23849826,
+      "params": 559896579
+    },
+    {
+      "name": "TF-IDF + LogReg C=10",
+      "subdir": "tfidf",
+      "weight": 0.213476,
+      "mu": 0.0,
+      "sd": 2.71736641,
+      "params": 411981
+    }
+  ],
+  "bias": [
+    0.0,
+    0.0,
+    -0.1499999999999999
+  ],
+  "threshold": 0.5
+}

@@ -1,0 +1,16 @@
+# Training + blending (relevance/, sentiment/, team/). Pinned versions for CPU inference: sentiment/package/requirements.txt
+pandas>=2.0
+numpy
+scikit-learn>=1.3
+scipy
+joblib
+torch>=2.1
+transformers>=4.40
+accelerate>=0.26
+sentencepiece
+protobuf
+psutil
+# team/ trainers (LoRA / QLoRA teacher) and cloud runs, optional:
+# peft
+# bitsandbytes
+# modal
